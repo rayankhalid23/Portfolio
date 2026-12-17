@@ -1,18 +1,25 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ريان خالد، مهندسة برمجيات</title>
-<meta name="claude:search" content="صفحة شخصية بالعربي لريان خالد، مهندسة برمجيات: تعريف قصير، وأعمالها في إطارات هواتف تفتح تفاصيل كل مشروع، واختيار لمشاكل الشغل، وتواصل. تصميم هادئ أحادي اللون، تشبه البورتفوليو.">
-<meta name="description" content="ريان خالد، مهندسة برمجيات. منظومة على قدّ مشكلتك.">
+<title>Rayan Khaled — Software Engineer</title>
+<meta name="description" content="Rayan Khaled is a software engineer and product thinker. I build digital products that solve real problems: Darbi, Matjari and more.">
+<meta name="theme-color" content="#F0EFED">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Rayan Khaled — Software Engineer">
+<meta property="og:description" content="I build digital products that solve real problems.">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Rayan Khaled — Software Engineer">
+<meta name="twitter:description" content="I build digital products that solve real problems.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Figtree:wght@400;500;600&family=Readex+Pro:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Figtree:wght@300;400;500;600&family=Readex+Pro:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
+
 :root{
   --ink:#1B1B1A;--muted:#6A6965;--paper:#F0EFED;--light:#FAF9F8;--frame:#D8D7D4;--line:#DFDEDA;
-  --orb-1:#1C1C1A;--orb-2:#6F6E69;--orb-3:#E2E1DD;
+  --orb-1:#1C1C1A;--orb-2:#6F6E69;--orb-3:#E2E1DD;--accent:#800000;
   --font:'Figtree','Readex Pro',Tahoma,sans-serif;
   --grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='.075'/%3E%3C/svg%3E");
 }
@@ -28,11 +35,6 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--ink);outline-offset
 .hero,.strip,.contact{position:relative}
 
 /* الشريط العلوي */
-.bar{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;font-size:clamp(12px,1cqw,13.5px)}
-.tools{display:flex;align-items:center;gap:14px}
-.pill{height:36px;padding:0 18px;background:transparent;border:1px solid #CFCEC9;border-radius:12px;font-weight:500;transition:border-color .25s,background-color .25s}
-.pill:hover{border-color:var(--ink);background:#fff}
-#mail{color:var(--muted);direction:ltr}
 .social{display:flex;justify-content:center;gap:6px;margin-top:18px;direction:ltr}
 .social a{display:grid;place-items:center;width:44px;height:44px;border-radius:12px;transition:background-color .25s,color .25s}
 .social a:hover{background:var(--ink);color:#fff}
@@ -41,13 +43,9 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--ink);outline-offset
 .ask:focus-within{border-color:var(--ink)}
 .ask input{flex:1;min-width:0;border:0;outline:0;background:none;padding:0 16px;font:inherit;font-size:16px;color:var(--ink)}
 #ask-send{display:grid;place-items:center;flex:none;width:40px;height:40px;border-radius:50%;background:var(--ink);color:#fff}
-.links{display:flex;gap:10px;direction:ltr;color:var(--muted)}
-.links a{transition:color .2s}
-.links a:hover{color:var(--ink)}
-.links .sep{color:#BBBAB5}
 
 /* البطل */
-.hero{z-index:3;border-radius:10px 10px var(--r) var(--r);padding:clamp(20px,3.5cqw,50px) 6cqw clamp(44px,5cqw,68px);text-align:center}
+.hero{z-index:3;position:relative;border-radius:10px 10px var(--r) var(--r);padding:clamp(20px,3.5cqw,50px) 6cqw clamp(44px,5cqw,68px);text-align:center}
 .orb{width:clamp(88px,7.8cqw,108px);aspect-ratio:1;margin:clamp(44px,5.8cqw,80px) auto 0;border-radius:50%;background:radial-gradient(circle closest-side,var(--orb-1) 0 36%,var(--orb-2) 72%,var(--orb-3) 100%)}
 .hero .who{margin-top:16px;color:var(--muted);font-size:clamp(13px,1.05cqw,14px);font-weight:400}
 h1,h2{font-weight:500;text-wrap:balance}
@@ -64,7 +62,6 @@ h1 span,h2 span{display:block}
 .btn:hover{background:#000;border-color:#000}
 .btn.ghost{background:transparent;color:var(--ink);border-color:#BFBEB9}
 .btn.ghost:hover{background:#fff;border-color:var(--ink)}
-.cta-row{display:flex;justify-content:center;flex-wrap:wrap;gap:12px;margin-top:clamp(28px,3cqw,42px)}
 
 /* المشاريع: عنوان كل مشروع فوق هاتفه */
 .strip{z-index:2;padding:clamp(56px,6cqw,88px) 6cqw clamp(36px,4cqw,56px);border-radius:0;background:none}
@@ -75,11 +72,12 @@ h1 span,h2 span{display:block}
 .works li>.shot{width:min(100%,230px);margin:0 auto;padding:0}
 .works .device{width:86cqw}
 .works .dots{display:none}
-.info{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:auto;padding-top:34px;text-align:right}
+.info{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:auto;padding-top:34px;text-align:start}
 .info h3{font-size:clamp(17px,1.6cqw,20px);font-weight:500;line-height:1.6}
 .info p{font-size:13px;font-weight:300;line-height:1.6;color:var(--muted)}
 .more{display:grid;place-items:center;flex:none;width:44px;height:44px;border:0;border-radius:50%;background:var(--ink);color:#fff;transition:transform .25s}
-.more:hover{transform:translateX(-3px)}
+.more:hover{background:var(--accent)}
+[dir=ltr] .more svg{transform:scaleX(-1)}
 .more svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
 .head{display:flex;flex-direction:column;align-items:center;gap:4px;margin-bottom:clamp(44px,4.6cqw,64px);font-weight:400}
 .head .en,.eyebrow{font-family:'Instrument Serif',Georgia,serif;font-style:italic;line-height:1.1}
@@ -113,12 +111,11 @@ footer .bar{width:100%;justify-content:center}
 
 /* نافذة تفاصيل المشروع */
 html:has(dialog[open]){overflow:hidden}
-dialog{margin:auto;width:min(880px,calc(100vw - 32px));max-height:calc(100dvh - 48px);padding:0;border:0;border-radius:16px;background:var(--light);color:var(--ink);overflow:auto;overscroll-behavior:contain;direction:rtl}
+dialog{margin:auto;width:min(880px,calc(100vw - 32px));max-height:calc(100dvh - 48px);padding:0;border:0;border-radius:16px;background:var(--light);color:var(--ink);overflow:auto;overscroll-behavior:contain}
 dialog[open]{animation:rise .35s ease}
 dialog::backdrop{background:rgba(27,27,26,.55)}
 @keyframes rise{from{opacity:0;transform:translateY(10px)}}
 .top{position:sticky;top:0;z-index:2;display:flex;align-items:center;gap:12px;padding:14px 40px;background:var(--light);border-bottom:1px solid var(--line)}
-.draft{padding:3px 12px;border:1px dashed var(--ink);border-radius:8px;font-size:12px;font-weight:500}
 .close{margin-inline-start:auto;height:36px;padding:0 18px;border:1px solid #CFCEC9;border-radius:12px;background:none;font-size:13px;font-weight:500}
 .close:hover{border-color:var(--ink)}
 .body{padding:34px 40px 40px}
@@ -144,7 +141,7 @@ dialog::backdrop{background:rgba(27,27,26,.55)}
 .desk img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:12px}
 .body .btn{display:flex;width:fit-content;margin:30px auto 0}
 
-.fab{position:fixed;z-index:9;left:calc(16px + env(safe-area-inset-left,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));display:grid;place-items:center;width:54px;height:54px;border-radius:50%;background:var(--ink);color:#fff;border:1px solid rgba(255,255,255,.35);box-shadow:0 10px 24px -10px rgba(27,27,26,.55);transition:transform .25s}
+.fab{position:fixed;z-index:9;inset-inline-end:calc(16px + env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));display:grid;place-items:center;width:54px;height:54px;border-radius:50%;background:var(--ink);color:#fff;border:1px solid rgba(255,255,255,.35);box-shadow:0 10px 24px -10px rgba(27,27,26,.55);transition:transform .25s}
 .fab:hover{transform:translateY(-3px)}
 .fab svg{width:27px;height:27px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
 body{padding-bottom:84px}
@@ -163,9 +160,6 @@ body{padding-bottom:84px}
   .gallery figure{flex:0 0 62%;scroll-snap-align:center}
   .page{width:calc(100vw - 16px);--r:14px}
   .hero{padding-inline:16px}
-  .bar{flex-direction:column;justify-content:center;gap:14px}
-  .tools{flex-wrap:wrap;justify-content:center}
-  #mail{width:100%;text-align:center}
   /* الهاتف: عنوان أهدى، وكل مشروع إطاره على اليمين وشرحه على اليسار */
   .hero{padding:8px 20px 44px}
   .name{font-size:min(12vw,60px);margin-top:56px}
@@ -190,204 +184,443 @@ body{padding-bottom:84px}
   footer{margin:0 24px;min-height:64px;font-size:12.5px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+/* ===== النسخة ثنائية اللغة ===== */
+.bar{display:flex;justify-content:center;align-items:center;gap:12px;font-size:13px}
+.topbar{display:flex;justify-content:flex-end}
+.pill{height:38px;padding:0 20px;border:1px solid #CFCEC9;border-radius:999px;background:transparent;font-size:13.5px;font-weight:500;transition:border-color .25s,background-color .25s}
+.pill:hover{border-color:var(--ink);background:#fff}
+.hero{padding-top:clamp(18px,2.4cqw,30px)}
+.eyebrow-top{margin-top:clamp(34px,4.4cqw,64px);font-size:clamp(12px,1.05cqw,13.5px);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:500}
+[dir=rtl] .eyebrow-top{letter-spacing:0;text-transform:none;font-size:clamp(13px,1.1cqw,14.5px)}
+.name{margin-top:clamp(18px,2.2cqw,30px)}
+.headline{font-size:clamp(22px,2.6cqw,34px);font-weight:400;line-height:1.5;margin:clamp(18px,2cqw,28px) auto 0;max-width:20em;text-wrap:balance}
+.hero .support{color:var(--muted);font-size:clamp(15px,1.3cqw,18px);font-weight:300;margin:12px auto 0;max-width:30em;text-wrap:balance}
+.avail{display:inline-flex;align-items:center;gap:8px;margin-top:clamp(20px,2.2cqw,30px);padding:5px 16px;border:1px solid var(--line);border-radius:999px;background:var(--light);font-size:12.5px;color:#4A4946}
+.avail::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.cta-row{display:flex;justify-content:center;flex-wrap:wrap;gap:12px;margin-top:clamp(22px,2.4cqw,32px)}
+.btn .ar{margin-inline-start:6px}
+.social{margin-top:clamp(20px,2.2cqw,30px)}
+.label{display:flex;justify-content:center;gap:8px;font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:500;margin-bottom:10px}
+[dir=rtl] .label{letter-spacing:0;text-transform:none;font-size:13.5px}
+.label b{color:var(--accent);font-weight:500}
+.head{margin-bottom:clamp(36px,4cqw,56px)}
+.head .en{font-size:clamp(34px,4cqw,52px)}
+[dir=rtl] .head .en{font-family:var(--font);font-style:normal;font-weight:500;font-size:clamp(28px,3.2cqw,42px)}
+.sec{text-align:center;padding:clamp(64px,7cqw,104px) 6cqw 0}
+.sec h2{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400;font-size:clamp(34px,4cqw,52px);line-height:1.2}
+[dir=rtl] .sec h2{font-family:var(--font);font-style:normal;font-weight:500;font-size:clamp(28px,3.2cqw,42px)}
+.about p{max-width:34em;margin:0 auto;font-size:clamp(16px,1.4cqw,19px);line-height:2;font-weight:300;color:#3D3C39}
+.about p+p{margin-top:16px}
+.about .lead{font-weight:400;color:var(--ink)}
+.caps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(22px,2.6cqw,36px) clamp(20px,3cqw,44px);width:min(100%,900px);margin:clamp(34px,4cqw,52px) auto 0;text-align:start}
+.caps h3{font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:500;padding-bottom:10px;border-bottom:1px solid var(--line);margin-bottom:12px}
+[dir=rtl] .caps h3{letter-spacing:0;text-transform:none;font-size:13.5px}
+.caps ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+.caps li{padding:3px 13px;border:1px solid var(--line);border-radius:999px;font-size:13.5px;background:var(--light)}
+.contact .cta{padding-top:clamp(64px,7cqw,104px)}
+.contact h2{font-size:clamp(26px,3.2cqw,42px);line-height:1.45;font-weight:500}
+.contact .sub2{margin-top:8px;color:var(--muted);font-size:clamp(15px,1.3cqw,18px);font-weight:300}
+.cta .ask{margin-top:clamp(26px,3cqw,38px)}
+.actions{margin-top:18px}
+.chips-link{display:inline-block}
+.body .row a{border-bottom:1px solid currentColor}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+@media(max-width:700px){
+  .hero{padding:12px 20px 40px}
+  .eyebrow-top{margin-top:36px;font-size:11.5px}
+  .name{margin-top:14px}
+  .headline{font-size:22px}
+  .hero .support{font-size:15px}
+  .cta-row .btn{flex:1 1 150px}
+  .sec{padding:56px 18px 0}
+  .caps{grid-template-columns:minmax(0,1fr);gap:22px;margin-top:30px}
+  .contact h2{font-size:24px}
+}
+
 </style>
 </head>
 <body>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="gp" x1="0" y1="0" x2=".6" y2="1"><stop stop-color="#D2D1CC"/><stop offset="1" stop-color="#ABAAA5"/></linearGradient><radialGradient id="gl"><stop stop-color="#fff" stop-opacity=".6"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient><linearGradient id="zp" x1="0" y1="0" x2=".6" y2="1"><stop stop-color="#DAD9D5"/><stop offset="1" stop-color="#B4B3AE"/></linearGradient><linearGradient id="zq" x1="0" y1="0" x2=".6" y2="1"><stop stop-color="#E6E5E1"/><stop offset="1" stop-color="#CDCCC7"/></linearGradient><radialGradient id="zl"><stop stop-color="#fff" stop-opacity=".75"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient><radialGradient id="zd"><stop stop-color="#5E5D59" stop-opacity=".55"/><stop offset="1" stop-color="#5E5D59" stop-opacity="0"/></radialGradient></defs></svg>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="gp" x1="0" y1="0" x2=".6" y2="1"><stop stop-color="#D2D1CC"/><stop offset="1" stop-color="#ABAAA5"/></linearGradient><radialGradient id="gl"><stop stop-color="#fff" stop-opacity=".6"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient><linearGradient id="zq" x1="0" y1="0" x2=".6" y2="1"><stop stop-color="#E6E5E1"/><stop offset="1" stop-color="#CDCCC7"/></linearGradient><radialGradient id="zd"><stop stop-color="#5E5D59" stop-opacity=".55"/><stop offset="1" stop-color="#5E5D59" stop-opacity="0"/></radialGradient></defs></svg>
 <main class="page">
 
 <section class="hero">
+  <div class="topbar"><button class="pill" id="lang" type="button"></button></div>
+  <p class="eyebrow-top" data-i18n="eyebrow"></p>
   <h1 class="name" lang="en" dir="ltr"><span class="ink">Rayan</span><span class="ink"><em>Khaled</em></span></h1>
-  <p class="sub">منظومتك على قدّ مشكلتك</p>
-  <p class="who">مهندسة برمجيات</p>
-  <form class="ask" id="ask">
-    <input id="ask-text" type="text" autocomplete="off" maxlength="300" placeholder="عندك مشكلة؟ احكيلي…" aria-label="احكيلي مشكلتك">
-    <a id="ask-send" href="#" target="_blank" rel="noopener" aria-label="إرسال عبر واتساب"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a>
-  </form>
-  <nav class="social" aria-label="تواصل">
-    <a data-link="linkedin" href="#" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8 11v5M8 8v.01M12 16v-5M16 16v-3a2 2 0 0 0-4 0"/></svg></a>
-    <a data-link="github" href="#" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.700 5.700 5.5 6-.6.6-.6 1.200-.5 2V21"/></svg></a>
-    <a data-link="instagram" href="#" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4"/><circle cx="12" cy="12" r="3"/><path d="M16.5 7.5v.01"/></svg></a>
-    <a data-link="whatsapp" href="#" target="_blank" rel="noopener" aria-label="واتساب" title="واتساب"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21l1.650-3.800a9 9 0 1 1 3.400 2.900z"/><path d="M9 10a.5.5 0 0 0 1 0V9a.5.5 0 0 0-1 0v1a5 5 0 0 0 5 5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0 0 1"/></svg></a>
-    <a data-link="email" href="#" target="_blank" rel="noopener" aria-label="الإيميل" title="الإيميل"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></a>
+  <p class="headline" data-i18n="headline"></p>
+  <p class="support" data-i18n="support"></p>
+  <p class="avail" data-i18n="avail"></p>
+  <div class="cta-row">
+    <a class="btn" href="#work" data-i18n="cta1"></a>
+    <a class="btn ghost" href="#contact" data-i18n="cta2"></a>
+  </div>
+  <nav class="social" data-i18n-aria="social">
+    <a data-link="linkedin" href="#" target="_blank" rel="noopener" data-i18n-aria="linkedin" data-i18n-title="linkedin"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8 11v5M8 8v.01M12 16v-5M16 16v-3a2 2 0 0 0-4 0"/></svg></a>
+    <a data-link="github" href="#" target="_blank" rel="noopener" data-i18n-aria="github" data-i18n-title="github"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg></a>
+    <a data-link="instagram" href="#" target="_blank" rel="noopener" data-i18n-aria="instagram" data-i18n-title="instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4"/><circle cx="12" cy="12" r="3"/><path d="M16.5 7.5v.01"/></svg></a>
+    <a data-link="whatsapp" href="#" target="_blank" rel="noopener" data-i18n-aria="whatsapp" data-i18n-title="whatsapp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9z"/><path d="M9 10a.5.5 0 0 0 1 0V9a.5.5 0 0 0-1 0v1a5 5 0 0 0 5 5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0 0 1"/></svg></a>
+    <a data-link="email" href="#" target="_blank" rel="noopener" data-i18n-aria="email" data-i18n-title="email"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></a>
   </nav>
 </section>
 
-<section class="strip" id="work" aria-label="أعمالي">
-  <h2 class="head"><span class="en" lang="en" dir="ltr">Selected work</span><span class="ar">أعمالي</span></h2>
+<section class="strip sec" id="work" aria-labelledby="work-title">
+  <p class="label"><b>01</b> / <span data-i18n="workLabel"></span></p>
+  <h2 class="head" id="work-title"><span class="en" data-i18n="workTitle"></span></h2>
   <ul class="works">
     <li>
       <div class="shot">
-        <button class="device" type="button" data-project="darby" aria-haspopup="dialog" aria-label="تفاصيل منصة دربي للتوصيل الطلابي المستقل">
+        <button class="device" type="button" data-project="darby" aria-haspopup="dialog">
           <span class="phone"><span class="screen" data-shot="darby">
+
 <svg class="slide on" viewBox="0 0 200 430" aria-hidden="true">
   <rect x="0" y="0" width="200" height="430" rx="0" fill="#F8F7F5" /><path d="M170 50H186" stroke="#1B1B1A" stroke-width="1" fill="none"/><path d="M176 56H186" stroke="#1B1B1A" stroke-width="1" fill="none"/><rect x="14" y="46" width="14" height="14" rx="2" fill="#D4D3CE" /><text x="186" y="102" font-size="30" font-weight="300" fill="#1B1B1A" >منصة</text><text x="186" y="138" font-size="30" font-weight="300" fill="#1B1B1A" >دربي</text><path d="M14 154H186" stroke="#1B1B1A" stroke-width="1" fill="none"/><rect x="14" y="166" width="172" height="90" rx="1" fill="url(#gp)" /><ellipse cx="70" cy="196" rx="58" ry="34" fill="url(#gl)"/><text x="186" y="286" font-size="10.5" font-weight="500" fill="#1B1B1A" >الأقسام</text><path d="M14 296H186" stroke="#1B1B1A" stroke-width="1" fill="none"/><rect x="108" y="307" width="78" height="4" rx="1" fill="#3A3A37" /><rect x="14" y="307" width="18" height="4" rx="1" fill="#CFCEC9" /><path d="M14 322H186" stroke="#E4E3DF" stroke-width="1" fill="none"/><rect x="124" y="333" width="62" height="4" rx="1" fill="#3A3A37" /><rect x="14" y="333" width="18" height="4" rx="1" fill="#CFCEC9" /><path d="M14 348H186" stroke="#E4E3DF" stroke-width="1" fill="none"/><rect x="96" y="359" width="90" height="4" rx="1" fill="#3A3A37" /><rect x="14" y="359" width="18" height="4" rx="1" fill="#CFCEC9" /><path d="M14 374H186" stroke="#E4E3DF" stroke-width="1" fill="none"/><rect x="116" y="385" width="70" height="4" rx="1" fill="#3A3A37" /><rect x="14" y="385" width="18" height="4" rx="1" fill="#CFCEC9" /><path d="M14 400H186" stroke="#E4E3DF" stroke-width="1" fill="none"/><rect x="0" y="400" width="200" height="30" rx="0" fill="#fff" /><path d="M0 400H200" stroke="#E4E3DF" stroke-width="1" fill="none"/><rect x="150" y="413" width="18" height="2.5" rx="1" fill="#1B1B1A" /><rect x="112" y="413" width="18" height="2.5" rx="1" fill="#D4D3CE" /><rect x="74" y="413" width="18" height="2.5" rx="1" fill="#D4D3CE" /><rect x="32" y="413" width="18" height="2.5" rx="1" fill="#D4D3CE" />
 </svg>
 <svg class="slide" viewBox="0 0 200 430" aria-hidden="true"><rect x="0" y="0" width="200" height="430" rx="0" fill="#F8F7F5" /><text x="186" y="60" font-size="15" font-weight="500" fill="#1B1B1A" >الأقسام</text><path d="M14 52H30" stroke="#1B1B1A" stroke-width="1" fill="none"/><path d="M14 57H30" stroke="#1B1B1A" stroke-width="1" fill="none"/><path d="M0 74H200" stroke="#E4E3DF" stroke-width="1" fill="none"/><rect x="144" y="98" width="42" height="42" rx="3" fill="#ECEBE7" /><rect x="60" y="110" width="72" height="4" rx="1" fill="#3A3A37" /><rect x="82" y="120" width="50" height="3.5" rx="1" fill="#CFCEC9" /><path d="M14 150H186" stroke="#E4E3DF" stroke-width="1" fill="none"/><rect x="144" y="160" width="42" height="42" rx="3" fill="#ECEBE7" /><rect x="74" y="172" width="58" height="4" rx="1" fill="#3A3A37" /><rect x="96" y="182" width="36" height="3.5" rx="1" fill="#CFCEC9" /><path d="M14 212H186" stroke="#E4E3DF" stroke-width="1" fill="none"/><rect x="144" y="222" width="42" height="42" rx="3" fill="#ECEBE7" /><rect x="46" y="234" width="86" height="4" rx="1" fill="#3A3A37" /><rect x="68" y="244" width="64" height="3.5" rx="1" fill="#CFCEC9" /><path d="M14 274H186" stroke="#E4E3DF" stroke-width="1" fill="none"/><rect x="144" y="284" width="42" height="42" rx="3" fill="#ECEBE7" /><rect x="68" y="296" width="64" height="4" rx="1" fill="#3A3A37" /><rect x="90" y="306" width="42" height="3.5" rx="1" fill="#CFCEC9" /><path d="M14 336H186" stroke="#E4E3DF" stroke-width="1" fill="none"/><rect x="144" y="346" width="42" height="42" rx="3" fill="#ECEBE7" /><rect x="54" y="358" width="78" height="4" rx="1" fill="#3A3A37" /><rect x="76" y="368" width="56" height="3.5" rx="1" fill="#CFCEC9" /><path d="M14 398H186" stroke="#E4E3DF" stroke-width="1" fill="none"/><rect x="0" y="400" width="200" height="30" rx="0" fill="#fff" /><path d="M0 400H200" stroke="#E4E3DF" stroke-width="1" fill="none"/><rect x="150" y="413" width="18" height="2.5" rx="1" fill="#1B1B1A" /><rect x="112" y="413" width="18" height="2.5" rx="1" fill="#D4D3CE" /><rect x="74" y="413" width="18" height="2.5" rx="1" fill="#D4D3CE" /><rect x="32" y="413" width="18" height="2.5" rx="1" fill="#D4D3CE" /></svg>
 <svg class="slide" viewBox="0 0 200 430" aria-hidden="true"><rect x="0" y="0" width="200" height="430" rx="0" fill="#F8F7F5" /><text x="186" y="60" font-size="15" font-weight="500" fill="#1B1B1A" >التفاصيل</text><path d="M14 52H30" stroke="#1B1B1A" stroke-width="1" fill="none"/><path d="M14 57H30" stroke="#1B1B1A" stroke-width="1" fill="none"/><path d="M0 74H200" stroke="#E4E3DF" stroke-width="1" fill="none"/><rect x="14" y="90" width="172" height="118" rx="1" fill="url(#zq)" /><ellipse cx="93.12" cy="158.44" rx="48.16" ry="40.12" fill="url(#zd)"/><rect x="86" y="230" width="100" height="7" rx="1" fill="#1B1B1A" /><rect x="14" y="252" width="172" height="3.5" rx="1" fill="#CFCEC9" /><rect x="28" y="264" width="158" height="3.5" rx="1" fill="#CFCEC9" /><rect x="20" y="276" width="166" height="3.5" rx="1" fill="#CFCEC9" /><rect x="74" y="288" width="112" height="3.5" rx="1" fill="#CFCEC9" /><path d="M14 314H186" stroke="#E4E3DF" stroke-width="1" fill="none"/><rect x="116" y="330" width="70" height="4" rx="1" fill="#3A3A37" /><rect x="142" y="340" width="44" height="3.5" rx="1" fill="#CFCEC9" /><path d="M14 362H186" stroke="#E4E3DF" stroke-width="1" fill="none"/><rect x="104" y="374" width="82" height="28" rx="8" fill="none" stroke="#1B1B1A"/><rect x="14" y="374" width="82" height="28" rx="8" fill="none" stroke="#D6D5D0"/></svg>
+          
           </span></span>
         </button>
         <div class="dots" aria-hidden="true"><i class="on"></i><i></i><i></i></div>
       </div>
       <div class="info">
-        <div><h3>دربي</h3><p>توصيل طلابي</p></div>
-        <button class="more" type="button" aria-haspopup="dialog" aria-label="رؤية تفاصيل دربي"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
+        <div><h3 data-i18n="tile.darby.t"></h3><p data-i18n="tile.darby.s"></p></div>
+        <button class="more" type="button" aria-haspopup="dialog" data-i18n-aria="details"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
       </div>
     </li>
     <li>
       <div class="shot">
-        <button class="device" type="button" data-project="matjari" aria-haspopup="dialog" aria-label="تفاصيل منصة متجري">
+        <button class="device" type="button" data-project="matjari" aria-haspopup="dialog">
           <span class="phone"><span class="screen" data-shot="matjari">
+
 <svg class="slide on" viewBox="0 0 200 430" aria-hidden="true">
   <rect x="0" y="0" width="200" height="430" rx="0" fill="#fff" /><text x="186" y="58" font-size="15" font-weight="500" fill="#1B1B1A" >لوحة التاجر</text><rect x="14" y="47" width="14" height="14" rx="2" fill="#D4D3CE" /><path d="M0 74H200" stroke="#E4E3DF" stroke-width="1" fill="none"/><text x="186" y="96" font-size="9" font-weight="400" fill="#8A8984" >المبيعات</text><path d="M14 112H186" stroke="#EFEEEB" stroke-width="1" fill="none"/><path d="M14 134H186" stroke="#EFEEEB" stroke-width="1" fill="none"/><path d="M14 156H186" stroke="#EFEEEB" stroke-width="1" fill="none"/><path d="M14 178H186" stroke="#EFEEEB" stroke-width="1" fill="none"/><path d="M14 166L36 158L58 162L80 142L102 148L124 130L146 136L168 118L186 122V178H14Z" fill="#F1F0ED"/><path d="M14 166L36 158L58 162L80 142L102 148L124 130L146 136L168 118L186 122" fill="none" stroke="#1B1B1A" stroke-width="1.3"/><path d="M14 194H186" stroke="#E4E3DF" stroke-width="1" fill="none"/><path d="M100 194V244" stroke="#E4E3DF"/><path d="M14 244H186" stroke="#E4E3DF" stroke-width="1" fill="none"/><text x="186" y="213" font-size="9" font-weight="400" fill="#8A8984" >الطلبات</text><rect x="150" y="224" width="36" height="7" rx="1" fill="#1B1B1A" /><text x="90" y="213" font-size="9" font-weight="400" fill="#8A8984" >المنتجات</text><rect x="62" y="224" width="28" height="7" rx="1" fill="#1B1B1A" /><text x="186" y="270" font-size="10.5" font-weight="500" fill="#1B1B1A" >آخر الطلبات</text><path d="M14 288H186" stroke="#1B1B1A" stroke-width="1" fill="none"/><rect x="166" y="296" width="20" height="20" rx="1" fill="#ECEBE7" /><rect x="102" y="300" width="56" height="4" rx="1" fill="#3A3A37" /><rect x="124" y="309" width="34" height="3.5" rx="1" fill="#CFCEC9" /><text x="14" y="310" font-size="8.5" font-weight="500" fill="#1B1B1A" text-anchor="end">جديد</text><path d="M14 319H186" stroke="#E4E3DF" stroke-width="1" fill="none"/><rect x="166" y="323" width="20" height="20" rx="1" fill="#ECEBE7" /><rect x="90" y="327" width="68" height="4" rx="1" fill="#3A3A37" /><rect x="130" y="336" width="28" height="3.5" rx="1" fill="#CFCEC9" /><text x="14" y="337" font-size="8.5" font-weight="400" fill="#8A8984" text-anchor="end">جاهز</text><path d="M14 346H186" stroke="#E4E3DF" stroke-width="1" fill="none"/><rect x="166" y="350" width="20" height="20" rx="1" fill="#ECEBE7" /><rect x="110" y="354" width="48" height="4" rx="1" fill="#3A3A37" /><rect x="118" y="363" width="40" height="3.5" rx="1" fill="#CFCEC9" /><text x="14" y="364" font-size="8.5" font-weight="400" fill="#8A8984" text-anchor="end">جاهز</text><path d="M14 373H186" stroke="#E4E3DF" stroke-width="1" fill="none"/><rect x="166" y="377" width="20" height="20" rx="1" fill="#ECEBE7" /><rect x="96" y="381" width="62" height="4" rx="1" fill="#3A3A37" /><rect x="128" y="390" width="30" height="3.5" rx="1" fill="#CFCEC9" /><text x="14" y="391" font-size="8.5" font-weight="400" fill="#8A8984" text-anchor="end">جاهز</text><path d="M14 400H186" stroke="#E4E3DF" stroke-width="1" fill="none"/><rect x="0" y="400" width="200" height="30" rx="0" fill="#fff" /><path d="M0 400H200" stroke="#E4E3DF" stroke-width="1" fill="none"/><rect x="150" y="413" width="18" height="2.5" rx="1" fill="#1B1B1A" /><rect x="112" y="413" width="18" height="2.5" rx="1" fill="#D4D3CE" /><rect x="74" y="413" width="18" height="2.5" rx="1" fill="#D4D3CE" /><rect x="32" y="413" width="18" height="2.5" rx="1" fill="#D4D3CE" />
 </svg>
 <svg class="slide" viewBox="0 0 200 430" aria-hidden="true"><rect x="0" y="0" width="200" height="430" rx="0" fill="#fff" /><text x="186" y="60" font-size="15" font-weight="500" fill="#1B1B1A" >المنتجات</text><path d="M14 52H30" stroke="#1B1B1A" stroke-width="1" fill="none"/><path d="M14 57H30" stroke="#1B1B1A" stroke-width="1" fill="none"/><path d="M0 74H200" stroke="#E4E3DF" stroke-width="1" fill="none"/><rect x="14" y="86" width="172" height="24" rx="8" fill="none" stroke="#D6D5D0"/><rect x="120" y="96" width="54" height="4" rx="1" fill="#CFCEC9" /><rect x="104" y="122" width="82" height="72" rx="1" fill="url(#zq)" /><ellipse cx="141.72" cy="163.76" rx="22.96" ry="24.48" fill="url(#zd)"/><rect x="134" y="202" width="52" height="4" rx="1" fill="#3A3A37" /><rect x="152" y="212" width="34" height="3.5" rx="1" fill="#CFCEC9" /><rect x="14" y="122" width="82" height="72" rx="1" fill="url(#zq)" /><ellipse cx="51.72" cy="163.76" rx="22.96" ry="24.48" fill="url(#zd)"/><rect x="36" y="202" width="60" height="4" rx="1" fill="#3A3A37" /><rect x="54" y="212" width="42" height="3.5" rx="1" fill="#CFCEC9" /><rect x="104" y="214" width="82" height="72" rx="1" fill="url(#zq)" /><ellipse cx="141.72" cy="255.76" rx="22.96" ry="24.48" fill="url(#zd)"/><rect x="122" y="294" width="64" height="4" rx="1" fill="#3A3A37" /><rect x="140" y="304" width="46" height="3.5" rx="1" fill="#CFCEC9" /><rect x="14" y="214" width="82" height="72" rx="1" fill="url(#zq)" /><ellipse cx="51.72" cy="255.76" rx="22.96" ry="24.48" fill="url(#zd)"/><rect x="50" y="294" width="46" height="4" rx="1" fill="#3A3A37" /><rect x="68" y="304" width="28" height="3.5" rx="1" fill="#CFCEC9" /><rect x="104" y="306" width="82" height="72" rx="1" fill="url(#zq)" /><ellipse cx="141.72" cy="347.76" rx="22.96" ry="24.48" fill="url(#zd)"/><rect x="138" y="386" width="48" height="4" rx="1" fill="#3A3A37" /><rect x="156" y="396" width="30" height="3.5" rx="1" fill="#CFCEC9" /><rect x="14" y="306" width="82" height="72" rx="1" fill="url(#zq)" /><ellipse cx="51.72" cy="347.76" rx="22.96" ry="24.48" fill="url(#zd)"/><rect x="40" y="386" width="56" height="4" rx="1" fill="#3A3A37" /><rect x="58" y="396" width="38" height="3.5" rx="1" fill="#CFCEC9" /><rect x="0" y="400" width="200" height="30" rx="0" fill="#fff" /><path d="M0 400H200" stroke="#E4E3DF" stroke-width="1" fill="none"/><rect x="150" y="413" width="18" height="2.5" rx="1" fill="#1B1B1A" /><rect x="112" y="413" width="18" height="2.5" rx="1" fill="#D4D3CE" /><rect x="74" y="413" width="18" height="2.5" rx="1" fill="#D4D3CE" /><rect x="32" y="413" width="18" height="2.5" rx="1" fill="#D4D3CE" /></svg>
 <svg class="slide" viewBox="0 0 200 430" aria-hidden="true"><rect x="0" y="0" width="200" height="430" rx="0" fill="#fff" /><text x="186" y="60" font-size="15" font-weight="500" fill="#1B1B1A" >الطلبات</text><path d="M14 52H30" stroke="#1B1B1A" stroke-width="1" fill="none"/><path d="M14 57H30" stroke="#1B1B1A" stroke-width="1" fill="none"/><path d="M0 74H200" stroke="#E4E3DF" stroke-width="1" fill="none"/><text x="186" y="98" font-size="9.5" font-weight="500" fill="#1B1B1A" >جديد</text><text x="146" y="98" font-size="9.5" font-weight="400" fill="#8A8984" >جاهز</text><path d="M14 108H186" stroke="#E4E3DF" stroke-width="1" fill="none"/><path d="M164 108H186" stroke="#1B1B1A" stroke-width="1.5" fill="none"/><rect x="158" y="123" width="28" height="28" rx="3" fill="#ECEBE7" /><rect x="84" y="128" width="64" height="4" rx="1" fill="#3A3A37" /><rect x="104" y="138" width="44" height="3.5" rx="1" fill="#CFCEC9" /><path d="M14 160H186" stroke="#E4E3DF" stroke-width="1" fill="none"/><text x="14" y="140" font-size="9" font-weight="500" fill="#1B1B1A" text-anchor="end">جديد</text><rect x="158" y="169" width="28" height="28" rx="3" fill="#ECEBE7" /><rect x="96" y="174" width="52" height="4" rx="1" fill="#3A3A37" /><rect x="116" y="184" width="32" height="3.5" rx="1" fill="#CFCEC9" /><path d="M14 206H186" stroke="#E4E3DF" stroke-width="1" fill="none"/><text x="14" y="186" font-size="9" font-weight="500" fill="#1B1B1A" text-anchor="end">جديد</text><rect x="158" y="215" width="28" height="28" rx="3" fill="#ECEBE7" /><rect x="78" y="220" width="70" height="4" rx="1" fill="#3A3A37" /><rect x="98" y="230" width="50" height="3.5" rx="1" fill="#CFCEC9" /><path d="M14 252H186" stroke="#E4E3DF" stroke-width="1" fill="none"/><text x="14" y="232" font-size="9" font-weight="400" fill="#8A8984" text-anchor="end">جاهز</text><rect x="158" y="261" width="28" height="28" rx="3" fill="#ECEBE7" /><rect x="90" y="266" width="58" height="4" rx="1" fill="#3A3A37" /><rect x="110" y="276" width="38" height="3.5" rx="1" fill="#CFCEC9" /><path d="M14 298H186" stroke="#E4E3DF" stroke-width="1" fill="none"/><text x="14" y="278" font-size="9" font-weight="400" fill="#8A8984" text-anchor="end">جاهز</text><rect x="158" y="307" width="28" height="28" rx="3" fill="#ECEBE7" /><rect x="82" y="312" width="66" height="4" rx="1" fill="#3A3A37" /><rect x="102" y="322" width="46" height="3.5" rx="1" fill="#CFCEC9" /><path d="M14 344H186" stroke="#E4E3DF" stroke-width="1" fill="none"/><text x="14" y="324" font-size="9" font-weight="400" fill="#8A8984" text-anchor="end">جاهز</text><rect x="158" y="353" width="28" height="28" rx="3" fill="#ECEBE7" /><rect x="98" y="358" width="50" height="4" rx="1" fill="#3A3A37" /><rect x="118" y="368" width="30" height="3.5" rx="1" fill="#CFCEC9" /><path d="M14 390H186" stroke="#E4E3DF" stroke-width="1" fill="none"/><text x="14" y="370" font-size="9" font-weight="400" fill="#8A8984" text-anchor="end">جاهز</text><rect x="0" y="400" width="200" height="30" rx="0" fill="#fff" /><path d="M0 400H200" stroke="#E4E3DF" stroke-width="1" fill="none"/><rect x="150" y="413" width="18" height="2.5" rx="1" fill="#1B1B1A" /><rect x="112" y="413" width="18" height="2.5" rx="1" fill="#D4D3CE" /><rect x="74" y="413" width="18" height="2.5" rx="1" fill="#D4D3CE" /><rect x="32" y="413" width="18" height="2.5" rx="1" fill="#D4D3CE" /></svg>
+          
           </span></span>
         </button>
         <div class="dots" aria-hidden="true"><i class="on"></i><i></i><i></i></div>
       </div>
       <div class="info">
-        <div><h3>متجري</h3><p>إدارة المتجر والبيع</p></div>
-        <button class="more" type="button" aria-haspopup="dialog" aria-label="رؤية تفاصيل متجري"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
+        <div><h3 data-i18n="tile.matjari.t"></h3><p data-i18n="tile.matjari.s"></p></div>
+        <button class="more" type="button" aria-haspopup="dialog" data-i18n-aria="details"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
       </div>
     </li>
     <li>
       <div class="shot">
-        <button class="device" type="button" data-project="zahoor" aria-haspopup="dialog" aria-label="تفاصيل موقع متجر زهور">
+        <button class="device" type="button" data-project="zahoor" aria-haspopup="dialog">
           <span class="phone"><span class="screen" data-shot="zahoor">
-<svg class="slide on" viewBox="0 0 200 430" aria-hidden="true">
-  <rect x="0" y="0" width="200" height="430" rx="0" fill="#fff" /><text x="186" y="58" font-size="14" font-weight="500" fill="#1B1B1A" >متجر زهور</text><path d="M14 52H30" stroke="#1B1B1A" stroke-width="1" fill="none"/><path d="M14 57H30" stroke="#1B1B1A" stroke-width="1" fill="none"/><rect x="0" y="72" width="200" height="178" rx="0" fill="url(#zp)" /><ellipse cx="86" cy="152" rx="70" ry="66" fill="url(#zl)"/><ellipse cx="74" cy="178" rx="44" ry="56" fill="url(#zd)"/><ellipse cx="78" cy="234" rx="66" ry="12" fill="url(#zd)"/><text x="186" y="282" font-size="21" font-weight="300" fill="#1B1B1A" >باقة</text><text x="186" y="308" font-size="21" font-weight="300" fill="#1B1B1A" >اليوم</text><rect x="14" y="286" width="52" height="24" rx="2" fill="#1B1B1A" /><text x="40" y="301.5" font-size="9" font-weight="500" fill="#fff" text-anchor="middle">اطلب</text><text x="186" y="334" font-size="9" font-weight="500" fill="#1B1B1A" >باقات</text><text x="146" y="334" font-size="9" font-weight="400" fill="#8A8984" >مناسبات</text><text x="94" y="334" font-size="9" font-weight="400" fill="#8A8984" >نباتات</text><path d="M14 341H186" stroke="#E4E3DF" stroke-width="1" fill="none"/><path d="M162 341H186" stroke="#1B1B1A" stroke-width="1.5" fill="none"/><rect x="104" y="350" width="82" height="44" rx="1" fill="url(#zq)" /><rect x="14" y="350" width="82" height="44" rx="1" fill="url(#zq)" /><ellipse cx="145" cy="376" rx="22" ry="20" fill="url(#zd)"/><ellipse cx="55" cy="374" rx="28" ry="18" fill="url(#zd)"/><text x="186" y="408" font-size="9" font-weight="500" fill="#1B1B1A" >باقة ورد</text><text x="96" y="408" font-size="9" font-weight="500" fill="#1B1B1A" >تنسيق خاص</text>
-</svg>
-<svg class="slide" viewBox="0 0 200 430" aria-hidden="true"><rect x="0" y="0" width="200" height="430" rx="0" fill="#fff" /><rect x="0" y="0" width="200" height="248" rx="0" fill="url(#zp)" /><ellipse cx="100" cy="122" rx="78" ry="72" fill="url(#zl)"/><ellipse cx="100" cy="152" rx="46" ry="62" fill="url(#zd)"/><ellipse cx="102" cy="224" rx="62" ry="11" fill="url(#zd)"/><text x="186" y="282" font-size="21" font-weight="300" fill="#1B1B1A" >باقة ورد</text><rect x="62" y="296" width="124" height="3.5" rx="1" fill="#CFCEC9" /><rect x="90" y="306" width="96" height="3.5" rx="1" fill="#CFCEC9" /><path d="M14 322H186" stroke="#E4E3DF" stroke-width="1" fill="none"/><rect x="134" y="334" width="52" height="26" rx="8" fill="none" stroke="#1B1B1A"/><rect x="74" y="334" width="52" height="26" rx="8" fill="none" stroke="#D6D5D0"/><rect x="14" y="334" width="52" height="26" rx="8" fill="none" stroke="#D6D5D0"/><rect x="148" y="345" width="24" height="4" rx="1" fill="#1B1B1A" /><rect x="88" y="345" width="24" height="4" rx="1" fill="#CFCEC9" /><rect x="28" y="345" width="24" height="4" rx="1" fill="#CFCEC9" /><rect x="14" y="380" width="172" height="32" rx="8" fill="#1B1B1A" /><text x="100" y="400" font-size="10.5" font-weight="500" fill="#fff" text-anchor="middle">اطلب</text></svg>
-<svg class="slide" viewBox="0 0 200 430" aria-hidden="true"><rect x="0" y="0" width="200" height="430" rx="0" fill="#fff" /><text x="186" y="60" font-size="15" font-weight="500" fill="#1B1B1A" >السلة</text><path d="M14 52H30" stroke="#1B1B1A" stroke-width="1" fill="none"/><path d="M14 57H30" stroke="#1B1B1A" stroke-width="1" fill="none"/><path d="M0 74H200" stroke="#E4E3DF" stroke-width="1" fill="none"/><rect x="128" y="90" width="58" height="68" rx="1" fill="url(#zq)" /><ellipse cx="154.68" cy="129.44" rx="16.24" ry="23.12" fill="url(#zd)"/><rect x="56" y="98" width="62" height="4" rx="1" fill="#3A3A37" /><rect x="80" y="108" width="38" height="3.5" rx="1" fill="#CFCEC9" /><rect x="14" y="134" width="56" height="20" rx="6" fill="none" stroke="#D6D5D0"/><path d="M22 144H30" stroke="#1B1B1A" stroke-width="1" fill="none"/><path d="M54 144H62" stroke="#1B1B1A" stroke-width="1" fill="none"/><path d="M58 140v8" stroke="#1B1B1A" fill="none"/><rect x="39" y="142.5" width="6" height="3" rx="1" fill="#1B1B1A" /><path d="M14 167H186" stroke="#E4E3DF" stroke-width="1" fill="none"/><rect x="128" y="176" width="58" height="68" rx="1" fill="url(#zq)" /><ellipse cx="154.68" cy="215.44" rx="16.24" ry="23.12" fill="url(#zd)"/><rect x="42" y="184" width="76" height="4" rx="1" fill="#3A3A37" /><rect x="66" y="194" width="52" height="3.5" rx="1" fill="#CFCEC9" /><rect x="14" y="220" width="56" height="20" rx="6" fill="none" stroke="#D6D5D0"/><path d="M22 230H30" stroke="#1B1B1A" stroke-width="1" fill="none"/><path d="M54 230H62" stroke="#1B1B1A" stroke-width="1" fill="none"/><path d="M58 226v8" stroke="#1B1B1A" fill="none"/><rect x="39" y="228.5" width="6" height="3" rx="1" fill="#1B1B1A" /><path d="M14 253H186" stroke="#E4E3DF" stroke-width="1" fill="none"/><rect x="128" y="288" width="58" height="4" rx="1" fill="#CFCEC9" /><rect x="14" y="288" width="34" height="4" rx="1" fill="#3A3A37" /><rect x="142" y="310" width="44" height="4" rx="1" fill="#CFCEC9" /><rect x="14" y="310" width="26" height="4" rx="1" fill="#3A3A37" /><path d="M14 330H186" stroke="#1B1B1A" stroke-width="1" fill="none"/><rect x="146" y="344" width="40" height="6" rx="1" fill="#1B1B1A" /><rect x="14" y="344" width="48" height="6" rx="1" fill="#1B1B1A" /><rect x="14" y="378" width="172" height="32" rx="8" fill="#1B1B1A" /><text x="100" y="398" font-size="10.5" font-weight="500" fill="#fff" text-anchor="middle">اطلب</text></svg>
+<svg class="slide on" viewBox="0 0 200 430" aria-hidden="true"><rect width="200" height="430" fill="#F8F7F5"/><rect x="14" y="48" width="34" height="8" rx="2" fill="#D4D3CE"/><rect x="108" y="46" width="78" height="12" rx="3" fill="#2B2B29"/><rect x="14" y="86" width="172" height="26" rx="13" fill="#fff" stroke="#E4E3DF"/><rect x="118" y="95" width="56" height="8" rx="2" fill="#D4D3CE"/><g fill="#fff" stroke="#E4E3DF"><rect x="14" y="132" width="172" height="76" rx="14"/><rect x="14" y="222" width="172" height="76" rx="14"/><rect x="14" y="312" width="172" height="76" rx="14"/></g><g fill="#ECEBE7"><rect x="26" y="144" width="42" height="52" rx="10"/><rect x="26" y="234" width="42" height="52" rx="10"/><rect x="26" y="324" width="42" height="52" rx="10"/></g><g fill="#CFCEC9"><rect x="82" y="150" width="90" height="6" rx="2"/><rect x="82" y="240" width="90" height="6" rx="2"/><rect x="82" y="330" width="90" height="6" rx="2"/></g><g fill="#E4E3DF"><rect x="82" y="166" width="60" height="5" rx="2"/><rect x="82" y="256" width="60" height="5" rx="2"/><rect x="82" y="346" width="60" height="5" rx="2"/></g><g fill="#800000"><rect x="132" y="180" width="40" height="14" rx="7"/><rect x="132" y="270" width="40" height="14" rx="7"/><rect x="132" y="360" width="40" height="14" rx="7"/></g></svg>
           </span></span>
         </button>
         <div class="dots" aria-hidden="true"><i class="on"></i><i></i><i></i></div>
       </div>
       <div class="info">
-        <div><h3>متجر زهور</h3><p>موقع ورد، قيد العمل</p></div>
-        <button class="more" type="button" aria-haspopup="dialog" aria-label="رؤية تفاصيل متجر زهور"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
+        <div><h3 data-i18n="tile.zahoor.t"></h3><p data-i18n="tile.zahoor.s"></p></div>
+        <button class="more" type="button" aria-haspopup="dialog" data-i18n-aria="details"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
       </div>
     </li>
   </ul>
 </section>
 
+<section class="sec about" id="about">
+  <p class="label"><b>02</b> / <span data-i18n="aboutLabel"></span></p>
+  <h2 data-i18n="aboutTitle"></h2>
+  <p class="lead" style="margin-top:28px" data-i18n="about1"></p>
+  <p data-i18n="about2"></p>
+  <p data-i18n="about3"></p>
+</section>
+
+<section class="sec" id="capabilities">
+  <p class="label"><b>03</b> / <span data-i18n="capsLabel"></span></p>
+  <h2 data-i18n="capsTitle"></h2>
+  <div class="caps" id="caps"></div>
+</section>
+
 <section class="contact" id="contact">
   <div class="cta">
-    <p class="eyebrow" lang="en" dir="ltr">Say hello</p>
-    <h2><span class="ink">نفهمها، نبنيها،</span><span class="ink">وتستلمها تخدم.</span></h2>
+    <p class="label"><b>04</b> / <span data-i18n="contactLabel"></span></p>
+    <h2 data-i18n="contactTitle"></h2>
+    <p class="sub2" data-i18n="contactSub"></p>
+    <form class="ask" id="ask">
+      <input id="ask-text" type="text" autocomplete="off" maxlength="300" data-i18n-ph="ph" data-i18n-aria="ph">
+      <a id="ask-send" href="#" target="_blank" rel="noopener" data-i18n-aria="send"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a>
+    </form>
     <div class="actions">
-      <a class="btn" data-link="email" href="#">إيميل</a>
-      <a class="btn ghost" data-link="whatsapp" href="#">واتساب</a>
+      <a class="btn" data-link="email" href="#" data-i18n="email"></a>
+      <a class="btn ghost" data-link="whatsapp" href="#" data-i18n="whatsapp"></a>
     </div>
   </div>
   <footer>
-    <div class="bar">
-      <span>© 2026 ريان خالد</span>
-    </div>
+    <div class="bar"><span data-i18n="foot"></span></div>
   </footer>
 </section>
 </main>
-<a class="fab" data-link="whatsapp" href="#" target="_blank" rel="noopener" aria-label="راسلني على واتساب" title="واتساب"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9z"/><path d="M9 10a.5.5 0 0 0 1 0V9a.5.5 0 0 0-1 0v1a5 5 0 0 0 5 5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0 0 1"/></svg></a>
+
+<a class="fab" data-link="whatsapp" href="#" target="_blank" rel="noopener" data-i18n-aria="whatsapp" data-i18n-title="whatsapp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9z"/><path d="M9 10a.5.5 0 0 0 1 0V9a.5.5 0 0 0-1 0v1a5 5 0 0 0 5 5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0 0 1"/></svg></a>
+
 <dialog id="project" aria-labelledby="p-title">
   <div class="top">
-    <span class="draft" id="p-draft">مسودة للمراجعة</span>
-    <button class="close" type="button">إغلاق</button>
+    <button class="close" type="button" data-i18n="close"></button>
   </div>
   <div class="body">
     <h2 id="p-title"></h2>
-    <p class="status">الحالة: <span id="p-status"></span></p>
+    <p class="status"><span data-i18n="status"></span>: <span id="p-status"></span></p>
     <div class="gallery" id="p-gallery"></div>
-    <p class="hint" id="p-hint">واجهات توضيحية مؤقتة</p>
+    <p class="hint" id="p-hint" data-i18n="illus"></p>
     <dl>
-      <div><dt>نبذة</dt><dd id="p-summary"></dd></div>
-      <div><dt>المشكلة</dt><dd id="p-problem"></dd></div>
-      <div><dt>الحل</dt><dd id="p-solution"></dd></div>
-      <div><dt>المستخدمين</dt><dd id="p-users"></dd></div>
-      <div><dt>أهم الوظائف</dt><dd id="p-features"></dd></div>
-      <div><dt>النتائج</dt><dd id="p-results"></dd></div>
-      <div><dt>التقنيات</dt><dd id="p-stack"></dd></div>
-      <div><dt>أسس البناء</dt><dd id="p-basis"></dd></div>
-      <div><dt>دوري</dt><dd id="p-role"></dd></div>
+      <div id="row-overview"><dt data-i18n="r.overview"></dt><dd id="p-overview"></dd></div>
+      <div id="row-problem"><dt data-i18n="r.problem"></dt><dd id="p-problem"></dd></div>
+      <div id="row-solution"><dt data-i18n="r.solution"></dt><dd id="p-solution"></dd></div>
+      <div id="row-role"><dt data-i18n="r.role"></dt><dd id="p-role"></dd></div>
+      <div id="row-users"><dt data-i18n="r.users"></dt><dd id="p-users"></dd></div>
+      <div id="row-features"><dt data-i18n="r.features"></dt><dd id="p-features"></dd></div>
+      <div id="row-arch"><dt data-i18n="r.arch"></dt><dd id="p-arch"></dd></div>
+      <div id="row-stack"><dt data-i18n="r.stack"></dt><dd id="p-stack"></dd></div>
+      <div id="row-challenges"><dt data-i18n="r.challenges"></dt><dd id="p-challenges"></dd></div>
+      <div id="row-links"><dt data-i18n="r.links"></dt><dd id="p-links"></dd></div>
     </dl>
     <div class="desk" id="p-desk"></div>
-    <a class="btn" id="p-cta" href="#contact">احكيلي عليها</a>
+    <a class="btn" id="p-cta" href="#contact" data-i18n="lets"></a>
   </div>
 </dialog>
-<p id="note" role="status"></p>
+<div id="note" role="status" aria-live="polite"></div>
+
 <script>
-const CONTACT = { email: "", whatsapp: "", linkedin: "", github: "", instagram: "" };
-// محتوى المشاريع: عدّلي النصوص هنا. بعد المراجعة خلّي draft: false فتختفي شارة «مسودة للمراجعة»
-const SOON = "تنضاف قريباً";
-const PROJECTS = {
-  matjari: {
-    draft: true,
-    title: "منصة متجري",
-    status: "في لمساتها الأخيرة",
-    summary: "منصة عربية لإدارة المتجر من مكان واحد: لوحة للتاجر فيها المخزون والمبيعات والتوصيل والتقارير، ومعاها متجر إلكتروني برابط خاص لكل تاجر.",
-    problem: "الطلبات تتوزع على الرسايل، والمخزون ينحسب باليد، والتاجر ما يشوفش صورة كاملة على شغله.",
-    solution: "نظام واحد يربط المتجر بالمخزن: الطلب يوصل للوحة، ويتابَع لين التسليم، والمخزون يتحرك معاه.",
-    users: ["مدير المتجر", "موظف المبيعات", "موظف المخزن", "مندوب التوصيل", "الزبون، ويطلب من غير تسجيل دخول"],
-    features: [
-      ["المبيعات والطلبات", ["بيع سريع وطلبات توصيل", "متابعة حالة الطلب لين التسليم", "إرجاع واستبدال", "فواتير PDF", "العمل وقت انقطاع النت مع مزامنة"]],
-      ["المخزون والمنتجات", ["خيارات حسب نوع النشاط", "باركود وQR ومسح سريع", "سجل حركات المخزون", "استيراد من Excel"]],
-      ["المتجر الإلكتروني", ["رابط وهوية خاصة لكل متجر", "سلة وطلب وتتبع", "تقييمات من مستلمي الطلبات", "يتثبّت على الهاتف كتطبيق"]],
-      ["التوصيل والنقد", ["ربط مع شركة درب السبيل", "واجهة خاصة بالمندوب", "سجل الزبائن وعهدة النقد"]],
-      ["الإدارة", ["موظفين بأدوار وصلاحيات", "عروض وخصومات", "تقارير المبيعات والمخزون والموظفين", "إشعارات لحظية"]],
-      ["مالك المنصة", ["متابعة المتاجر والاشتراكات", "حدود الاستعمال لكل باقة"]]
-    ],
-    stack: ["الواجهة: React 19، Vite، Tailwind CSS، وتطبيق ويب قابل للتثبيت (PWA)", "الخلفية: Python، FastAPI، SQLAlchemy، Alembic، WebSocket", "البيانات والنشر: TiDB (MySQL)، Docker"],
-    basis: ["عربية من اليمين لليسار", "كل متجر يشوف بياناته بس", "اختبارات آلية للواجهة والخلفية"],
-    role: "تصميم المنتج وتطويره: الواجهة، والخلفية، وقاعدة البيانات.",
-    captions: ["لوحة التحكم", "المبيعات والطلبات", "واجهة المتجر"],
-    desktop: [["shots/matjari-desk-1.webp", "المنتجات: السعر والمتوفر والمحجوز والمباع"], ["shots/matjari-desk-2.webp", "المبيعات والطلبات: الحالة من أول الطلب"]]
+const CONTACT = { email: "", whatsapp: "218916466628", linkedin: "", github: "https://github.com/rayankhalid23", instagram: "" };
+
+const T = {
+  en: {
+    title: "Rayan Khaled — Software Engineer",
+    desc: "Rayan Khaled is a software engineer and product thinker. I build digital products that solve real problems: Darbi, Matjari and more.",
+    lang: "العربية", langAria: "التبديل إلى العربية",
+    eyebrow: "Software Engineer · Product Thinker · Builder",
+    headline: "I build digital products that solve real problems.",
+    support: "I turn ideas into functional, thoughtful and scalable digital experiences.",
+    avail: "Available for opportunities",
+    cta1: "Explore my work", cta2: "Get in touch",
+    social: "Contact links", linkedin: "LinkedIn", github: "GitHub", instagram: "Instagram", whatsapp: "WhatsApp", email: "Email",
+    workLabel: "Selected work", workTitle: "Things I've built.",
+    "tile.darby.t": "Darbi", "tile.darby.s": "Student transportation platform",
+    "tile.matjari.t": "Matjari", "tile.matjari.s": "Multi-tenant commerce SaaS",
+    "tile.zahoor.t": "Flower workshops", "tile.zahoor.s": "Booking app · In progress",
+    details: "View details",
+    aboutLabel: "About", aboutTitle: "Beyond writing code.",
+    about1: "I'm a software engineer interested in building products that make everyday work easier.",
+    about2: "My approach combines engineering, problem-solving and product thinking. I enjoy understanding how things work, finding what can be improved, and turning ideas into practical digital solutions.",
+    about3: "I believe the best products aren't just built to work. They're built to make a difference.",
+    capsLabel: "Capabilities", capsTitle: "What I bring to the table.",
+    "g.frontend": "Frontend", "g.backend": "Backend", "g.data": "Database", "g.arch": "Architecture", "g.tools": "Tools", "g.product": "Product",
+    contactLabel: "Contact", contactTitle: "Have something interesting in mind?",
+    contactSub: "Let's build something meaningful.",
+    ph: "Tell me about it…", send: "Send on WhatsApp",
+    foot: "© 2026 Rayan Khaled · Libya",
+    soon: "Coming soon.", writeFirst: "Write your message first.", waSoon: "WhatsApp number coming soon.",
+    close: "Close", lets: "Let's talk",
+    "r.overview": "Overview", "r.problem": "The problem", "r.solution": "The solution", "r.role": "My role", "r.users": "Users",
+    "r.features": "Key features", "r.arch": "Technical architecture", "r.stack": "Technologies", "r.challenges": "Engineering challenges", "r.links": "Links",
+    status: "Status", desk: "On desktop", illus: "Illustrative preview. Real screens will replace it.",
+    shotAlt: "Screen {i} of {t}"
   },
-  zahoor: {
-    draft: true,
-    title: "موقع متجر زهور",
-    status: "قيد التنفيذ",
-    summary: "موقع لمحل ورد يعرض الباقات ويسهّل طلبها.",
-    problem: "اختيار الباقة بالصور والرسايل ياخذ وقت، والتفاصيل تضيع.",
-    solution: "صفحة واضحة لكل باقة، وسلة تلم الطلب.",
-    features: ["تصفح الباقات", "صفحة لكل باقة", "سلة الطلب"],
-    role: "تطوير الموقع."
-  },
-  darby: {
-    draft: true,
-    title: "منصة دربي للتوصيل الطلابي المستقل",
-    status: "مشروع تخرج، 2026",
-    summary: "منصة تنظّم توصيل الطلاب من البيت إلى المدرسة في طرابلس الكبرى: تطبيق لولي الأمر، وتطبيق للسائق، ولوحة إدارة، على خلفية واحدة، مع ذكاء اصطناعي يفهم اللهجة الليبية.",
-    problem: "أولياء الأمور يدوّرون على سائق من منشورات فيسبوك: لا هوية موثّقة، ولا تتبع للرحلة، وأسعار متفاوتة. والسائقون مساراتهم عشوائية ودخلهم غير مستقر. المشكلة رصدناها ميدانياً بمقابلات مع أولياء أمور وسائقين.",
-    solution: "منظومة موثوقة: سائقون موثّقون، وتتبع لحظي للرحلة، واشتراكات بتسعير واضح ومحفظة مالية، وترتيب للسائقين بأدائهم الفعلي بدل النجوم.",
-    users: ["مدير النظام والمشرف", "ولي الأمر", "السائق"],
-    features: [
-      ["تطبيق ولي الأمر", ["تسجيل برمز تحقق (OTP)", "إدارة الأبناء والمدارس والعناوين", "البحث عن سائق وطلب اشتراك", "تتبع الرحلة لحظياً", "التقييم والشكاوى"]],
-      ["تطبيق السائق", ["تسجيل على مرحلتين مع الوثائق القانونية", "إدارة المركبة ومناطق العمل", "الطلبات والرحلات", "المحفظة"]],
-      ["لوحة الإدارة", ["إدارة المشرفين والسائقين", "اعتماد التسجيل وطلبات التعديل", "المدارس والنطاق الجغرافي", "الرقابة على الرحلات والشكاوى"]],
-      ["الرحلات والسلامة", ["تتبع GPS لحظي", "سياج جغرافي حول البيت والمدرسة", "ترتيب المحطات حسب اتجاه الرحلة", "توزيع بديل عند عطل المركبة", "تنبيه طوارئ (SOS)"]],
-      ["المال", ["محفظة بقيد مزدوج", "تسعير حسب المسافة ونوع المركبة وعدد الأبناء", "تأكيد الدفع"]],
-      ["الذكاء الاصطناعي", ["فهم الشكاوى باللهجة الليبية وتقدير خطورتها", "توصية للإدارة بخمس مستويات إجراء", "ترتيب السائقين بالأداء الفعلي", "رجوع تلقائي للبحث التقليدي عند تعطّل الخدمة"]]
-    ],
-    results: ["فهم اللهجة الليبية بدقة تتجاوز 92%", "توصيات الإدارة بدقة 91.5%", "تحسّن 10.2 نقطة في جودة ترتيب السائقين (NDCG@5) مقارنة بالبحث التقليدي"],
-    stack: ["الخلفية ولوحة الإدارة: Laravel وواجهات API، المصادقة بـ Sanctum", "التطبيقات: Flutter", "البيانات: MySQL، وFirebase للإشعارات والتتبع، وGoogle Maps", "الذكاء الاصطناعي: خدمة مستقلة بـ MARBERT 2 وXGBoost وLightGBM"],
-    basis: ["بنية نظيفة: Controller وService وRequest وResource", "صلاحيات حسب الدور وتشفير كلمات السر", "نطاق أولي: طرابلس الكبرى، من الروضة حتى الثانوية"],
-    role: "مسؤولة عن الباك اند وقاعدة البيانات والـ API. الفريق من ثلاثة أشخاص، والواجهات وتجربة الاستخدام (UX) من مسؤولية باقي الفريق.",
-    captions: ["تسجيل الدخول", "اختيار نوع الحساب", "تسجيل السائق"],
-    desktop: [["shots/darby-desk-1.webp", "لوحة الإدارة: تسجيل الدخول"], ["shots/darby-desk-2.webp", "لوحة الإدارة: إدارة السائقين والوثائق"]]
+  ar: {
+    title: "ريان خالد، مهندسة برمجيات",
+    desc: "ريان خالد، مهندسة برمجيات تفكّر كمنتج. أبني منتجات رقمية تحلّ مشاكل حقيقية: دربي ومتجري وغيرهم.",
+    lang: "EN", langAria: "Switch to English",
+    eyebrow: "مهندسة برمجيات · تفكّر كمنتج · تبني",
+    headline: "أبني منتجات رقمية تحلّ مشاكل حقيقية.",
+    support: "أحوّل الأفكار إلى تجارب رقمية عملية ومدروسة، منظومة على قدّ مشكلتك.",
+    avail: "متاحة لفرص عمل",
+    cta1: "استكشف أعمالي", cta2: "تواصل معي",
+    social: "روابط التواصل", linkedin: "LinkedIn", github: "GitHub", instagram: "Instagram", whatsapp: "واتساب", email: "الإيميل",
+    workLabel: "أعمال مختارة", workTitle: "أشياء بنيتها.",
+    "tile.darby.t": "دربي", "tile.darby.s": "منصة توصيل طلابي",
+    "tile.matjari.t": "متجري", "tile.matjari.s": "منصة تجارة متعددة المتاجر",
+    "tile.zahoor.t": "ورش الورد", "tile.zahoor.s": "تطبيق حجز · قيد التنفيذ",
+    details: "رؤية التفاصيل",
+    aboutLabel: "من أنا", aboutTitle: "أبعد من كتابة الكود.",
+    about1: "أنا مهندسة برمجيات مهتمة ببناء منتجات رقمية تعالج مشكلات حقيقية وتسهّل حياة المستخدمين.",
+    about2: "أجمع بين التفكير الهندسي وفهم احتياجات المستخدم وتصميم الحلول العملية. أستمتع بتحويل الأفكار إلى أنظمة متكاملة، والبحث عن طرق أفضل لبناء المنتجات وتطويرها.",
+    about3: "أؤمن إن أفضل المنتجات ما تتبني بس باش تخدم، تتبني باش تفرق.",
+    capsLabel: "المهارات", capsTitle: "ما أقدّمه.",
+    "g.frontend": "الواجهات", "g.backend": "الخلفية", "g.data": "قواعد البيانات", "g.arch": "البنية", "g.tools": "الأدوات", "g.product": "المنتج",
+    contactLabel: "تواصل", contactTitle: "عندك فكرة أو مشكلة؟",
+    contactSub: "خلّينا نبنيها صح.",
+    ph: "احكيلي عنها…", send: "إرسال عبر واتساب",
+    foot: "© 2026 ريان خالد · ليبيا",
+    soon: "ينضاف قريباً.", writeFirst: "اكتب رسالتك أول.", waSoon: "رقم الواتساب ينضاف قريباً.",
+    close: "إغلاق", lets: "تواصل معي",
+    "r.overview": "نبذة", "r.problem": "المشكلة", "r.solution": "الحل", "r.role": "دوري", "r.users": "المستخدمين",
+    "r.features": "أهم الوظائف", "r.arch": "البنية التقنية", "r.stack": "التقنيات", "r.challenges": "تحديات هندسية", "r.links": "روابط",
+    status: "الحالة", desk: "على الكمبيوتر", illus: "معاينة توضيحية، ولقطات حقيقية بتحل محلها.",
+    shotAlt: "واجهة {i} من {t}"
   }
 };
 
-// لقطات المشاريع: حطي مسارات الصور (مثلاً ["shots/m1.png", "shots/m2.png"]) فتحل محل الرسومات. المقاس طولي 9:19.5
-const SHOTS = { darby: ["shots/darby-1.webp", "shots/darby-2.webp", "shots/darby-3.webp"], matjari: ["shots/matjari-1.webp", "shots/matjari-2.webp", "shots/matjari-3.webp"], zahoor: [] };
+const CHIPS = {
+  frontend: { en: ["React 19", "JavaScript", "Tailwind CSS", "Vite", "PWA"], ar: ["React 19", "JavaScript", "Tailwind CSS", "Vite", "PWA"] },
+  backend: { en: ["Python", "FastAPI", "Laravel", "REST APIs", "WebSocket"], ar: ["Python", "FastAPI", "Laravel", "REST APIs", "WebSocket"] },
+  data: { en: ["MySQL", "TiDB", "SQLAlchemy", "Alembic"], ar: ["MySQL", "TiDB", "SQLAlchemy", "Alembic"] },
+  arch: { en: ["Multi-tenant isolation", "Role-based access", "API design", "Offline sync"], ar: ["عزل المتاجر", "صلاحيات حسب الدور", "تصميم الـ API", "العمل بدون إنترنت"] },
+  tools: { en: ["Git", "GitHub", "Docker", "Vitest"], ar: ["Git", "GitHub", "Docker", "Vitest"] },
+  product: { en: ["UI/UX", "Product thinking", "Problem solving"], ar: ["UI/UX", "التفكير المنتجي", "حل المشكلات"] }
+};
 
+const PROJECTS = {
+  en: {
+    darby: {
+      title: "Darbi — Student Transportation Platform",
+      status: "Graduation project, 2026",
+      overview: "A platform that organises independent school transport in Greater Tripoli: a parent app, a driver app and an admin dashboard on one backend, plus an AI service that understands complaints written in Libyan Arabic.",
+      problem: "Parents look for drivers through Facebook posts: no verified identity, no trip tracking, inconsistent prices. Drivers get random routes and unstable income. We observed this in the field through interviews with parents and drivers.",
+      solution: "A trusted system: verified drivers, live trip tracking, subscriptions with clear pricing and a wallet, and driver ranking based on actual performance instead of star ratings.",
+      role: "Backend, database and API. The team had three members; the interfaces and UX were designed and built by the rest of the team.",
+      users: ["Admin and supervisor", "Parent", "Driver"],
+      features: [
+        ["Parent app", ["Sign-up with a one-time code (OTP)", "Children, schools and addresses", "Find a driver and request a subscription", "Live trip tracking", "Ratings and complaints"]],
+        ["Driver app", ["Two-step registration with legal documents", "Vehicle and service areas", "Requests and trips", "Wallet"]],
+        ["Admin dashboard", ["Supervisors and drivers", "Approval of registrations and change requests", "Schools and service areas", "Oversight of trips and complaints"]],
+        ["Trips and safety", ["Live GPS tracking", "Geofences around home and school", "Stop order based on trip direction", "Reassignment when a vehicle breaks down", "SOS alert"]],
+        ["Payments", ["Double-entry wallet", "Pricing by distance, vehicle type and number of children", "Payment confirmation"]],
+        ["AI", ["Understands complaints in Libyan Arabic and estimates severity", "Recommends one of five action levels to admins", "Ranks drivers by actual performance", "Falls back to classic search if the service is down"]]
+      ],
+      arch: ["Laravel API with a layered structure: controllers, services, form requests and resources.", "Token authentication with Laravel Sanctum and role-based permissions.", "MySQL for data, Firebase for notifications and tracking, Google Maps for routing.", "A separate AI service built with MARBERT 2, XGBoost and LightGBM."],
+      stack: ["Backend and admin dashboard: Laravel, Sanctum", "Mobile apps: Flutter (built by teammates)", "Data and services: MySQL, Firebase, Google Maps", "AI service: MARBERT 2, XGBoost, LightGBM"],
+      challenges: ["Money: a double-entry wallet so every payment and payout is traceable.", "Live trips: real-time GPS tracking with geofences, and reassignment when a vehicle breaks down.", "Resilience: the AI service is optional, so the platform falls back to classic search when it is unavailable."],
+      captions: ["Login", "Choosing an account type", "Driver registration"],
+      desktop: [["shots/darby-desk-1.webp", "Admin dashboard: login"], ["shots/darby-desk-2.webp", "Admin dashboard: drivers and documents"]]
+    },
+    matjari: {
+      title: "Matjari — Multi-Tenant Commerce Management SaaS",
+      status: "Final touches",
+      overview: "An Arabic platform for running a store from one place: a merchant dashboard for inventory, sales, delivery and reports, plus a public online store on its own link for every merchant.",
+      problem: "Orders are scattered across messages, stock is counted by hand, and the merchant never sees the full picture of the business.",
+      solution: "One system that connects the store to the warehouse: an order lands in the dashboard, is tracked until delivery, and the stock moves with it.",
+      role: "Product design and development: the interface, the backend and the database.",
+      users: ["Store manager", "Sales staff", "Warehouse staff", "Delivery agent", "Customer, who orders without signing in"],
+      features: [
+        ["Sales and orders", ["Quick sale and delivery orders", "Order status until delivery", "Returns and exchanges", "PDF invoices", "Works offline and syncs later"]],
+        ["Inventory and products", ["Options by business type", "Barcode, QR and quick scan", "Stock movement history", "Excel import"]],
+        ["Online store", ["Own link and identity per store", "Cart, checkout and tracking", "Ratings from people who received orders", "Installable on a phone like an app"]],
+        ["Delivery and cash", ["Integration with a delivery company", "A dedicated agent interface", "Customer ledger and cash custody"]],
+        ["Management", ["Staff with roles and permissions", "Offers and discounts", "Sales, inventory and staff reports", "Live notifications"]],
+        ["Platform owner", ["Stores and subscriptions overview", "Usage limits per plan"]]
+      ],
+      arch: ["Multi-tenant: every merchant sees only their own data. The store identifier comes from the auth token, and a central tenant layer adds the isolation conditions to every query.", "React 19 single-page app, installable as a PWA, with an offline mode that syncs when the connection returns.", "FastAPI REST API, with WebSocket for live notifications.", "TiDB (MySQL-compatible) through SQLAlchemy, migrations with Alembic, deployed with Docker."],
+      stack: ["Frontend: React 19, Vite, Tailwind CSS, PWA", "Backend: Python, FastAPI, SQLAlchemy, Alembic, WebSocket", "Data and deployment: TiDB (MySQL), Docker", "Testing: automated tests for frontend and backend"],
+      challenges: ["Tenant isolation: any new query has to respect it, so it is enforced in one place and covered by dedicated tests.", "Database compatibility: TiDB rejects child-table conditions inside JOIN ON, so isolation conditions are applied in WHERE.", "Plan limits: usage limits per subscription plan are enforced on the server."],
+      captions: ["Dashboard", "Sales and orders", "Storefront"],
+      desktop: [["shots/matjari-desk-1.webp", "Products: price, available, reserved and sold"], ["shots/matjari-desk-2.webp", "Sales and orders: status from the first step"]]
+    },
+    zahoor: {
+      title: "Flower workshops — Booking App",
+      status: "In progress",
+      overview: "A mobile web app for booking flower-arranging workshops: browse upcoming workshops by city, book a seat with a deposit, track the booking status, and see past workshops with what attendees said.",
+      role: "Web development.",
+      features: ["Upcoming workshops by city", "Seat booking with a deposit", "Payment by bank transfer, phone number or cash", "Booking status tracking", "Past workshops and attendee comments", "Owner dashboard"],
+      arch: ["A static site: HTML, CSS and vanilla JavaScript, installable as a PWA.", "No backend yet: data lives on the device, so this is a working prototype with sample data."],
+      stack: ["HTML, CSS, JavaScript", "PWA", "Hosted on Netlify"],
+      links: [["Live demo", "https://flower-mvsm.netlify.app/app.html"]]
+    }
+  },
+  ar: {
+    darby: {
+      title: "دربي: منصة التوصيل الطلابي المستقل",
+      status: "مشروع تخرج، 2026",
+      overview: "منصة تنظّم توصيل الطلاب من البيت إلى المدرسة في طرابلس الكبرى: تطبيق لولي الأمر، وتطبيق للسائق، ولوحة إدارة، على خلفية واحدة، مع خدمة ذكاء اصطناعي تفهم الشكاوى باللهجة الليبية.",
+      problem: "أولياء الأمور يدوّرون على سائق من منشورات فيسبوك: لا هوية موثّقة، ولا تتبع للرحلة، وأسعار متفاوتة. والسائقون مساراتهم عشوائية ودخلهم غير مستقر. المشكلة رصدناها ميدانياً بمقابلات مع أولياء أمور وسائقين.",
+      solution: "منظومة موثوقة: سائقون موثّقون، وتتبع لحظي للرحلة، واشتراكات بتسعير واضح ومحفظة مالية، وترتيب للسائقين بأدائهم الفعلي بدل النجوم.",
+      role: "الباك إند وقاعدة البيانات والـ API. الفريق من ثلاثة أشخاص، والواجهات وتجربة الاستخدام من تصميم وتنفيذ باقي الفريق.",
+      users: ["مدير النظام والمشرف", "ولي الأمر", "السائق"],
+      features: [
+        ["تطبيق ولي الأمر", ["تسجيل برمز تحقق (OTP)", "إدارة الأبناء والمدارس والعناوين", "البحث عن سائق وطلب اشتراك", "تتبع الرحلة لحظياً", "التقييم والشكاوى"]],
+        ["تطبيق السائق", ["تسجيل على مرحلتين مع الوثائق القانونية", "إدارة المركبة ومناطق العمل", "الطلبات والرحلات", "المحفظة"]],
+        ["لوحة الإدارة", ["إدارة المشرفين والسائقين", "اعتماد التسجيل وطلبات التعديل", "المدارس والنطاق الجغرافي", "الرقابة على الرحلات والشكاوى"]],
+        ["الرحلات والسلامة", ["تتبع GPS لحظي", "سياج جغرافي حول البيت والمدرسة", "ترتيب المحطات حسب اتجاه الرحلة", "توزيع بديل عند عطل المركبة", "تنبيه طوارئ (SOS)"]],
+        ["المال", ["محفظة بقيد مزدوج", "تسعير حسب المسافة ونوع المركبة وعدد الأبناء", "تأكيد الدفع"]],
+        ["الذكاء الاصطناعي", ["فهم الشكاوى باللهجة الليبية وتقدير خطورتها", "توصية للإدارة بخمس مستويات إجراء", "ترتيب السائقين بالأداء الفعلي", "رجوع تلقائي للبحث التقليدي عند تعطّل الخدمة"]]
+      ],
+      arch: ["واجهة API بـ Laravel ببنية طبقات: Controller وService وRequest وResource.", "مصادقة بالتوكن عبر Laravel Sanctum وصلاحيات حسب الدور.", "MySQL للبيانات، وFirebase للإشعارات والتتبع، وGoogle Maps للمسارات.", "خدمة ذكاء اصطناعي مستقلة مبنية بـ MARBERT 2 وXGBoost وLightGBM."],
+      stack: ["الخلفية ولوحة الإدارة: Laravel وSanctum", "تطبيقات الهاتف: Flutter (من تنفيذ باقي الفريق)", "البيانات والخدمات: MySQL وFirebase وGoogle Maps", "الذكاء الاصطناعي: MARBERT 2 وXGBoost وLightGBM"],
+      challenges: ["المال: محفظة بقيد مزدوج باش كل دفعة وكل تحويل يتتبع.", "الرحلات اللحظية: تتبع GPS مباشر مع سياج جغرافي، وتوزيع بديل عند عطل المركبة.", "الصمود: خدمة الذكاء الاصطناعي اختيارية، فالمنصة ترجع للبحث التقليدي لو تعطلت."],
+      captions: ["تسجيل الدخول", "اختيار نوع الحساب", "تسجيل السائق"],
+      desktop: [["shots/darby-desk-1.webp", "لوحة الإدارة: تسجيل الدخول"], ["shots/darby-desk-2.webp", "لوحة الإدارة: إدارة السائقين والوثائق"]]
+    },
+    matjari: {
+      title: "متجري: منصة إدارة تجارة متعددة المتاجر",
+      status: "في لمساتها الأخيرة",
+      overview: "منصة عربية لإدارة المتجر من مكان واحد: لوحة للتاجر فيها المخزون والمبيعات والتوصيل والتقارير، ومعاها متجر إلكتروني برابط خاص لكل تاجر.",
+      problem: "الطلبات تتوزع على الرسايل، والمخزون ينحسب باليد، والتاجر ما يشوفش صورة كاملة على شغله.",
+      solution: "نظام واحد يربط المتجر بالمخزن: الطلب يوصل للوحة، ويتابَع لين التسليم، والمخزون يتحرك معاه.",
+      role: "تصميم المنتج وتطويره: الواجهة، والخلفية، وقاعدة البيانات.",
+      users: ["مدير المتجر", "موظف المبيعات", "موظف المخزن", "مندوب التوصيل", "الزبون، ويطلب من غير تسجيل دخول"],
+      features: [
+        ["المبيعات والطلبات", ["بيع سريع وطلبات توصيل", "متابعة حالة الطلب لين التسليم", "إرجاع واستبدال", "فواتير PDF", "العمل وقت انقطاع النت مع مزامنة"]],
+        ["المخزون والمنتجات", ["خيارات حسب نوع النشاط", "باركود وQR ومسح سريع", "سجل حركات المخزون", "استيراد من Excel"]],
+        ["المتجر الإلكتروني", ["رابط وهوية خاصة لكل متجر", "سلة وطلب وتتبع", "تقييمات من مستلمي الطلبات", "يتثبّت على الهاتف كتطبيق"]],
+        ["التوصيل والنقد", ["ربط مع شركة توصيل", "واجهة خاصة بالمندوب", "سجل الزبائن وعهدة النقد"]],
+        ["الإدارة", ["موظفين بأدوار وصلاحيات", "عروض وخصومات", "تقارير المبيعات والمخزون والموظفين", "إشعارات لحظية"]],
+        ["مالك المنصة", ["متابعة المتاجر والاشتراكات", "حدود الاستعمال لكل باقة"]]
+      ],
+      arch: ["متعددة المتاجر: كل تاجر يشوف بياناته بس. معرّف المتجر ييجي من التوكن، وطبقة مركزية تضيف شروط العزل لكل استعلام.", "تطبيق React 19 بصفحة واحدة، يتثبّت كتطبيق (PWA)، وفيه وضع يخدم بدون إنترنت ويزامن لما ترجع الشبكة.", "واجهة FastAPI من نوع REST، مع WebSocket للإشعارات اللحظية.", "TiDB (متوافقة مع MySQL) عبر SQLAlchemy، وترحيلات Alembic، والنشر بـ Docker."],
+      stack: ["الواجهة: React 19 وVite وTailwind CSS وPWA", "الخلفية: Python وFastAPI وSQLAlchemy وAlembic وWebSocket", "البيانات والنشر: TiDB (MySQL) وDocker", "الاختبارات: اختبارات آلية للواجهة والخلفية"],
+      challenges: ["عزل المتاجر: أي استعلام جديد لازم يحترمه، فهو يتفرض في مكان واحد وعليه اختبارات مخصصة.", "توافق قاعدة البيانات: TiDB ترفض شروط الجدول الفرعي داخل JOIN ON، فشروط العزل تتحط في WHERE.", "حدود الباقات: حدود الاستعمال لكل اشتراك تتفرض من السيرفر."],
+      captions: ["لوحة التحكم", "المبيعات والطلبات", "واجهة المتجر"],
+      desktop: [["shots/matjari-desk-1.webp", "المنتجات: السعر والمتوفر والمحجوز والمباع"], ["shots/matjari-desk-2.webp", "المبيعات والطلبات: الحالة من أول الطلب"]]
+    },
+    zahoor: {
+      title: "ورش الورد: تطبيق حجز",
+      status: "قيد التنفيذ",
+      overview: "تطبيق ويب للهاتف لحجز ورش تنسيق الورد: تصفح الورش القادمة حسب المدينة، وحجز مقعد بعربون، ومتابعة حالة الحجز، ومشاهدة الورش السابقة وآراء الحاضرات.",
+      role: "تطوير الموقع.",
+      features: ["الورش القادمة حسب المدينة", "حجز مقعد بعربون", "الدفع بتحويل مصرفي أو برقم الهاتف أو كاش", "متابعة حالة الحجز", "الورش السابقة وتعليقات الحاضرات", "لوحة للمالكة"],
+      arch: ["موقع ثابت: HTML وCSS وJavaScript بدون مكتبات، يتثبّت كتطبيق (PWA).", "من غير باك إند لسه: البيانات تتحفظ على الجهاز، فهو نموذج يخدم ببيانات تجريبية."],
+      stack: ["HTML وCSS وJavaScript", "PWA", "مستضاف على Netlify"],
+      links: [["جرّب النسخة التجريبية", "https://flower-mvsm.netlify.app/app.html"]]
+    }
+  }
+};
+
+
+const SHOTS = { darby: ["shots/darby-1.webp", "shots/darby-2.webp", "shots/darby-3.webp"], matjari: ["shots/matjari-1.webp", "shots/matjari-2.webp", "shots/matjari-3.webp"], zahoor: [] };
 const calmMotion = matchMedia("(prefers-reduced-motion: reduce)");
 const canHover = matchMedia("(hover: hover)");
 const dialog = document.getElementById("project");
 const real = new Set();
+let lang = "en", current = null;
 
+const t = key => T[lang][key] ?? key;
+const el = (tag, text) => { const n = document.createElement(tag); if (text) n.textContent = text; return n; };
+const list = items => { const ul = el("ul"); ul.append(...items.map(x => el("li", x))); return ul; };
+
+/* ===== اللغة ===== */
+function setLang(next, persist) {
+  lang = next;
+  if (persist) { try { localStorage.setItem("lang", lang); } catch (e) {} }
+  const root = document.documentElement;
+  root.lang = lang; root.dir = lang === "ar" ? "rtl" : "ltr";
+  document.title = t("title");
+  document.querySelector('meta[name="description"]').content = t("desc");
+  document.querySelectorAll('meta[property="og:title"],meta[name="twitter:title"]').forEach(m => m.content = t("title"));
+  document.querySelectorAll("[data-i18n]").forEach(n => n.textContent = t(n.dataset.i18n));
+  document.querySelectorAll("[data-i18n-aria]").forEach(n => n.setAttribute("aria-label", t(n.dataset.i18nAria)));
+  document.querySelectorAll("[data-i18n-title]").forEach(n => n.title = t(n.dataset.i18nTitle));
+  document.querySelectorAll("[data-i18n-ph]").forEach(n => n.placeholder = t(n.dataset.i18nPh));
+  const btn = document.getElementById("lang");
+  btn.textContent = t("lang"); btn.setAttribute("aria-label", t("langAria")); btn.lang = lang === "ar" ? "en" : "ar";
+  document.querySelectorAll(".more,.device").forEach(b => {
+    const key = (b.dataset.project || b.closest("li").querySelector(".device").dataset.project);
+    b.setAttribute("aria-label", t("details") + ": " + t("tile." + key + ".t"));
+  });
+  const caps = document.getElementById("caps");
+  caps.replaceChildren(...Object.keys(CHIPS).map(g => { const box = el("div"); box.append(el("h3", t("g." + g)), list(CHIPS[g][lang])); return box; }));
+  if (dialog.open && current) fillProject(current.key, current.from);
+}
+
+/* ===== المشاريع ===== */
 document.querySelectorAll(".more").forEach(b => b.addEventListener("click", () => b.closest("li").querySelector(".device").click()));
-
+const loads = [];
 document.querySelectorAll(".device").forEach((device, order) => {
   const card = device.closest("li");
   const screen = device.querySelector(".screen");
@@ -403,14 +636,11 @@ document.querySelectorAll(".device").forEach((device, order) => {
     const held = (canHover.matches && card.matches(":hover")) || card.querySelector(":focus-visible");
     if (!held && !dialog.open && !calmMotion.matches) go(index + 1);
   }, 3800 + order * 550);
-
   const key = device.dataset.project;
-  Promise.all(SHOTS[key].map(src => new Promise(done => {
+  loads.push(Promise.all(SHOTS[key].map(src => new Promise(done => {
     const img = new Image();
-    img.className = "slide";
-    img.alt = "";
-    img.onload = () => done(img);
-    img.onerror = () => done(null);
+    img.className = "slide"; img.alt = "";
+    img.onload = () => done(img); img.onerror = () => done(null);
     img.src = src;
   }))).then(loaded => {
     const images = loaded.filter(Boolean);
@@ -420,38 +650,42 @@ document.querySelectorAll(".device").forEach((device, order) => {
     dots.hidden = images.length < 2;
     go(0);
     real.add(key);
-  });
-
+  }));
   device.addEventListener("click", () => openProject(key, device));
 });
 
 let opener = null;
-function openProject(key, from) {
-  const project = PROJECTS[key];
-  opener = from;
-  document.getElementById("p-draft").style.visibility = project.draft ? "visible" : "hidden";
-  ["title", "status", "summary", "problem", "solution", "role"].forEach(field => {
-    document.getElementById("p-" + field).textContent = project[field] || SOON;
+function fillProject(key, from) {
+  const p = PROJECTS[lang][key];
+  document.getElementById("p-title").textContent = p.title;
+  document.getElementById("p-status").textContent = p.status;
+  ["overview", "problem", "solution", "role"].forEach(f => {
+    document.getElementById("row-" + f).hidden = !p[f];
+    document.getElementById("p-" + f).textContent = p[f] || "";
   });
-  const el = (tag, text) => { const node = document.createElement(tag); if (text) node.textContent = text; return node; };
-  const list = items => { const ul = el("ul"); ul.append(...items.map(text => el("li", text))); return ul; };
-  ["users", "results", "stack", "basis"].forEach(field => {
-    const dd = document.getElementById("p-" + field), items = project[field];
-    dd.parentElement.hidden = !items;
-    dd.replaceChildren(...(items ? [list(items)] : []));
+  ["users", "arch", "stack", "challenges"].forEach(f => {
+    document.getElementById("row-" + f).hidden = !p[f];
+    document.getElementById("p-" + f).replaceChildren(...(p[f] ? [list(p[f])] : []));
   });
   const features = document.getElementById("p-features");
-  if (!project.features.length) features.textContent = SOON;
-  else if (typeof project.features[0] === "string") features.replaceChildren(list(project.features));
-  else {
-    const groups = el("div");
-    groups.className = "groups";
-    groups.append(...project.features.map(([name, items]) => { const group = el("section"); group.append(el("h4", name), list(items)); return group; }));
-    features.replaceChildren(groups);
+  document.getElementById("row-features").hidden = !p.features;
+  if (p.features) {
+    if (typeof p.features[0] === "string") features.replaceChildren(list(p.features));
+    else {
+      const groups = el("div"); groups.className = "groups";
+      groups.append(...p.features.map(([name, items]) => { const g = el("section"); g.append(el("h4", name), list(items)); return g; }));
+      features.replaceChildren(groups);
+    }
   }
+  document.getElementById("row-links").hidden = !p.links;
+  document.getElementById("p-links").replaceChildren(...(p.links || []).map(([label, url]) => {
+    const wrap = el("p"), a = el("a", label);
+    a.href = url; a.target = "_blank"; a.rel = "noopener";
+    wrap.append(a); return wrap;
+  }));
   const desk = document.getElementById("p-desk");
-  desk.hidden = !project.desktop;
-  desk.replaceChildren(...(project.desktop ? [el("h3", "على الكمبيوتر"), ...project.desktop.map(([src, caption]) => {
+  desk.hidden = !p.desktop;
+  desk.replaceChildren(...(p.desktop ? [el("h3", t("desk")), ...p.desktop.map(([src, caption]) => {
     const figure = el("figure"), img = el("img");
     img.src = src; img.alt = caption; img.loading = "lazy";
     figure.append(img, el("figcaption", caption));
@@ -461,20 +695,26 @@ function openProject(key, from) {
     const figure = document.createElement("figure");
     figure.innerHTML = '<span class="phone"><span class="screen"></span></span>';
     const copy = slide.cloneNode(true);
+    copy.classList.add("on");
     copy.removeAttribute("aria-hidden");
-    copy.setAttribute(copy.tagName === "IMG" ? "alt" : "aria-label", `واجهة ${i + 1} من ${project.title}`);
+    copy.setAttribute(copy.tagName === "IMG" ? "alt" : "aria-label", t("shotAlt").replace("{i}", i + 1).replace("{t}", p.title));
     if (copy.tagName !== "IMG") copy.setAttribute("role", "img");
     figure.querySelector(".screen").append(copy);
-    if (project.captions && real.has(key)) figure.append(el("figcaption", project.captions[i]));
+    if (p.captions && real.has(key)) figure.append(el("figcaption", p.captions[i]));
     return figure;
   }));
   document.getElementById("p-hint").hidden = real.has(key);
-  dialog.showModal();
-  dialog.scrollTop = 0;
 }
+function openProject(key, from) {
+  opener = from; current = { key, from };
+  fillProject(key, from);
+  if (!dialog.open) dialog.showModal();
+  dialog.scrollTop = 0;
+  try { history.replaceState(null, "", "#" + key); } catch (e) {}
+}
+const clearHash = () => { try { history.replaceState(null, "", location.pathname + location.search); } catch (e) {} };
 
 dialog.querySelector(".close").addEventListener("click", () => dialog.close());
-// الضغط خارج النافذة يقفلها
 const outside = e => {
   const box = dialog.getBoundingClientRect();
   return e.clientX < box.left || e.clientX > box.right || e.clientY < box.top || e.clientY > box.bottom;
@@ -482,36 +722,24 @@ const outside = e => {
 let pressedOutside = false;
 dialog.addEventListener("pointerdown", e => { pressedOutside = e.target === dialog && outside(e); });
 dialog.addEventListener("click", e => { if (pressedOutside && outside(e)) dialog.close(); });
-dialog.addEventListener("close", () => {
-  if (opener) opener.focus({ preventScroll: true });
-});
+dialog.addEventListener("close", () => { current = null; clearHash(); if (opener) opener.focus({ preventScroll: true }); });
 document.getElementById("p-cta").addEventListener("click", e => {
-  e.preventDefault();
-  opener = null;
-  dialog.close();
+  e.preventDefault(); opener = null; dialog.close();
   document.getElementById("contact").scrollIntoView();
-  document.querySelector('#contact [data-link="email"]').focus({ preventScroll: true });
 });
 
+/* ===== التواصل ===== */
 const note = document.getElementById("note");
 let timer;
 const say = text => {
-  note.textContent = text;
-  note.classList.add("on");
-  clearTimeout(timer);
-  timer = setTimeout(() => note.classList.remove("on"), 2600);
+  note.textContent = text; note.classList.add("on");
+  clearTimeout(timer); timer = setTimeout(() => note.classList.remove("on"), 2600);
 };
 document.querySelectorAll("[data-link]").forEach(a => {
   const key = a.dataset.link, value = CONTACT[key];
-  if (!value) {
-    a.addEventListener("click", e => { e.preventDefault(); say("الرابط هذا ينضاف قريباً."); });
-    return;
-  }
-  a.href = key === "email" ? "mailto:" + value
-    : key === "whatsapp" ? "https://wa.me/" + value.replace(/\D/g, "")
-    : value;
+  if (!value) { a.addEventListener("click", e => { e.preventDefault(); say(t("soon")); }); return; }
+  a.href = key === "email" ? "mailto:" + value : key === "whatsapp" ? "https://wa.me/" + value.replace(/\D/g, "") : value;
 });
-/* حقل الرسالة: يفتح واتساب والرسالة جاهزة، والزائر هو اللي يرسلها */
 const askText = document.getElementById("ask-text");
 const askSend = document.getElementById("ask-send");
 const waNumber = CONTACT.whatsapp.replace(/\D/g, "");
@@ -519,7 +747,7 @@ askSend.addEventListener("click", e => {
   const text = askText.value.trim();
   if (!text || !waNumber) {
     e.preventDefault();
-    say(text ? "رقم الواتساب ينضاف قريباً." : "اكتب مشكلتك أول.");
+    say(text ? t("waSoon") : t("writeFirst"));
     askText.focus();
     return;
   }
@@ -527,6 +755,15 @@ askSend.addEventListener("click", e => {
 });
 document.getElementById("ask").addEventListener("submit", e => { e.preventDefault(); askSend.click(); });
 
+document.getElementById("lang").addEventListener("click", () => setLang(lang === "en" ? "ar" : "en", true));
+
+/* ===== البداية: الإنجليزية افتراضية، واللغة المختارة تتحفظ ===== */
+let saved = null;
+try { saved = localStorage.getItem("lang"); } catch (e) {}
+const asked = new URLSearchParams(location.search).get("lang");
+setLang(asked === "ar" || asked === "en" ? asked : saved === "ar" ? "ar" : "en", false);
+const fromHash = location.hash.slice(1);
+if (PROJECTS.en[fromHash]) Promise.all(loads).then(() => openProject(fromHash, document.querySelector(`.device[data-project="${fromHash}"]`)));
 </script>
 </body>
 </html>
